@@ -1,1 +1,106 @@
-/* add css here */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: #f3f5f8;
+  color: #333;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 560px;
+}
+
+.task-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+#task {
+  flex: 1 1 260px;
+  min-width: 180px;
+  padding: 12px 14px;
+  border: 1px solid #cdd2d8;
+  border-radius: 8px;
+  font-size: 16px;
+  background: white;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid #4b76e1;
+  background: #4b76e1;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+button:hover {
+  background: #3d62c4;
+}
+
+#up {
+  display: none;
+}
+
+#show {
+  width: 100%;
+}
+
+#show > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: white;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid #e0e4ea;
+  margin-bottom: 12px;
+}
+
+#show p {
+  margin: 0;
+  flex: 1;
+  word-break: break-word;
+}
+
+#show button {
+  min-width: 80px;
+  padding: 10px 14px;
+  font-size: 13px;
+}
+
+#show button:first-of-type {
+  background: #f0ad4e;
+  border-color: #e69b32;
+}
+
+#show button:first-of-type:hover {
+  background: #d79339;
+}
+
+#show button:last-of-type {
+  background: #e14b4b;
+  border-color: #c83d3d;
+}
+
+#show button:last-of-type:hover {
+  background: #c63939;
+}
